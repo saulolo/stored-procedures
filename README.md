@@ -3,9 +3,6 @@ Este proyecto es una aplicación de escritorio simple construida con **Java Swin
 **procedimientos almacenados** para la gestión de datos. La aplicación permite listar e insertar registros de personas en 
 una base de datos PostgreSQL, garantizando la separación de la lógica de negocio y la interfaz de usuario.
 
-Este repositorio es de carácter **Educativo** con fines de estudio sobre la iniciación del aprendizaje del lenguaje
-de **Java** con **SQL**.
-
 _Autor: Saul Echeverri_   
 _Edición: 2025_
 

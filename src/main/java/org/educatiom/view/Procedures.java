@@ -7,7 +7,7 @@ import javax.swing.*;
 import java.awt.*;
 import java.sql.SQLException;
 
-public class Procedures extends javax.swing.JFrame {
+public class Procedures extends JFrame {
 
     private JButton listarAlumnosButton;
     private JButton limpiarListaButton;
